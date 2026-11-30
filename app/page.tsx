@@ -1,10 +1,11 @@
+// import { SeverityNumber } from "@opentelemetry/api-logs"
 import EventCard from "@/components/EventCard"
 import ExploreBtn from "@/components/Explore"
 import {events} from "@/lib/constants"
-
-
+// import { posthogLogger } from "@/instrumentation"
 
 const Page = () => {
+
   return (
     <section >
       <h1 className="text-center">The Hub for Every Dev <br /> Event You Can&apos;t Miss</h1>
